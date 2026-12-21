@@ -4,5 +4,19 @@
       "mcp__docs__read_text_file",
       "mcp__docs__list_directory"
     ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/run-tests.js\"",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
   }
 }
