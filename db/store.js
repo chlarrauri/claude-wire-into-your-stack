@@ -36,16 +36,9 @@ function updateUser(id, fields) {
   return user;
 }
 
-// Remove a user. Returns the removed user, or undefined if none has that id.
-function deleteUser(id) {
-  const index = users.findIndex((user) => user.id === id);
-  if (index === -1) return undefined;
-  return users.splice(index, 1)[0];
-}
-
 // Reset to the seed data. Used by the tests so each one starts clean.
 function reset() {
   seed();
 }
 
-module.exports = { listUsers, getUser, createUser, updateUser, deleteUser, reset };
+module.exports = { listUsers, getUser, createUser, updateUser, reset };
