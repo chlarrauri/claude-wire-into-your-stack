@@ -4,9 +4,12 @@ argument-hint: <resource>
 allowed-tools: Read, Grep, Glob
 ---
 
-Review the `$ARGUMENTS` resource of this Express API. This is a read-only review: do not edit any file.
+Resource argument: "$ARGUMENTS"
 
-If no resource name was given (the text after "Review the" above is empty), ask which resource to review (for example `users`) and stop.
+## 0. Check the argument first
+If there is nothing, or only spaces, between the quotes on the "Resource argument" line above, no resource was given. Ask which resource to review (for example `users`) and stop: do not read any file, do not guess a resource, and ignore every step below.
+
+Otherwise, review the `$ARGUMENTS` resource of this Express API. This is a read-only review: do not edit any file.
 
 ## 1. Read
 - `CLAUDE.md` (the conventions are listed there)
